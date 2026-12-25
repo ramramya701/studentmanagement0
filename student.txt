@@ -1,0 +1,4 @@
+Student management System
+Student name:ramya
+usn :0098
+department :cse
